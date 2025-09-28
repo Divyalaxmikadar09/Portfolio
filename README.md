@@ -32,7 +32,7 @@ It was created to practice deploying static websites and making them accessible 
 
 3. Create a new GitHub repository and push your code:
 
-   git remote add origin [https://github.com/Divyalaxmikadar09/my-static-site.git](https://github.com/Divyalaxmikadar09/my-static-site.git)
+   git remote add origin [https://github.com/Divyalaxmikadar09/Portfolio](https://github.com/Divyalaxmikadar09/Portfolio)
    git branch -M main
    git push -u origin main
 
@@ -58,6 +58,6 @@ my-static-site/
 └── 523e5a70-e620-439b-91ef-7fcae0f0667d.pdf  - Cloud Mastery Training certificate
 
 🌐 Live Demo
-🔗 View Website: [https://divyalaxmikadar09.github.io/my-static-site/](https://divyalaxmikadar09.github.io/my-static-site/)
+🔗 View Website: [https://divyalaxmikadar09.github.io/Portfolio](https://divyalaxmikadar09.github.io/Portfolio)
 
 
